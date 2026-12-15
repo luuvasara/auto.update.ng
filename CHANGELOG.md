@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- fix: the Plugins tab no longer says the Unraid OS is never updated
+
 ## 2026.12.15.3 (beta)
 
 - New icon: Unraid's own update glyph (cloud-download), on the Plugins page and in Settings
